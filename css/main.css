@@ -2,7 +2,7 @@ html {
   scroll-behavior: smooth;
 }
 
-* {
+/* * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -19,4 +19,507 @@ a {
 img {
   display: block;
   width: 100%;
+} */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
 }
+
+body {
+  background-color: white;
+  font-family: sans-serif;
+
+  /* max-width: 1200px; */
+}
+
+#header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+#header .nav-bar .nav-list {
+  display: flex;
+
+  /* flex-direction: column; */
+  gap: 10px;
+  cursor: pointer;
+}
+
+#header .nav-bar span {
+  color: white;
+  background-color: rgb(9 75 9);
+  padding: 10px;
+}
+
+#header .nav-bar .nav-list li a {
+  color: black;
+  text-decoration: none;
+}
+
+#header .btn {
+  background: rgb(9 75 9);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+#header .nav-bar button:hover {
+  background-color: green;
+}
+
+#header .menu-bar {
+  display: none;
+}
+
+/* hero-style */
+
+#hero-section .hero-content {
+  background-image: url("./public/Hero\ Image.png");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+  padding: 60px 80px;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero-section .hero-content .hero-head {
+  color: white;
+  font-weight: 500;
+  font-size: 50px;
+}
+
+#hero-section .hero-content .hero-head span {
+  color: rgb(204 197 157);
+}
+
+#hero-section .hero-content .hero-pg {
+  color: white;
+  padding: 0 33%;
+}
+
+#hero-section .hero-content .btn {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-content .btn .btn-color {
+  background-color: white;
+  color: black;
+  border: none;
+  width: 100px;
+  height: 35px;
+}
+
+.hero-content .btn .btn-nocolor {
+  border-color: white;
+  background-color: transparent;
+  color: white;
+  width: 100px;
+}
+
+/* section 2 css */
+#liberty-empire {
+  display: flex;
+  padding: 60px 80px;
+  gap: 40px;
+  place-items: center center;
+}
+
+#liberty-empire .empire-img {
+  position: relative;
+  display: inline-block;
+}
+
+#liberty-empire .empire-img .bg {
+  background-color: rgb(9 75 9);
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+#liberty-empire .empire-img .image {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+#liberty-empire .empire-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.empire-content .empire-pg {
+  color: gray;
+  font-size: 14px;
+}
+
+#liberty-empire .empire-content .btn  {
+  width: 100px;
+  height: 30px;
+  color: white;
+  background-color: rgb(9 75 9);
+  border: none;
+}
+
+/* section 3 */
+#certificate {
+  padding: 60px 80px;
+  background-color: rgb(237 243 237);
+}
+
+#certificate .certificate-empire {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.certificate-empire .certificate-box1 .certificate-header {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.certificate-empire .certificate-box1 .certificate-pg {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.certificate-empire .certificate-box1 img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.certificate-empire .certificate-box2 img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.certificate-empire .certificate-box2 .certificate-pg {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* section 4 */
+#service {
+  padding: 60px 80px;
+}
+
+#service .service-heading {
+  text-align: center;
+  margin: 30px;
+}
+
+#service .service-heading p {
+  color: #555;
+  margin-top: 10px;
+}
+
+#service .service-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+#service .service-box .service-card {
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#service .service-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+#service .service-box h1 {
+  font-size: 18px;
+}
+
+#service .service-box p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+#service .service-box .button {
+  margin-top: auto;
+  background: none;
+  border: none;
+  color: #1f7a4d;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* section 5 */
+#client-section {
+  padding: 60px 80px;
+  background-color: rgb(237 243 237);
+}
+
+#client-section .client-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+#client-section .client-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+#client-section .client-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+#client-section .clients-comments {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+#client-section .clients-comments .boxes {
+  background: #fff;
+  padding: 25px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.clients-comments .boxes .flex {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.clients-comments .boxes .flex .flex-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.clients-comments .boxes .flex .flex-name {
+  font-size: 16px;
+  margin: 0;
+}
+
+.clients-comments .boxes .flex .flex-pg {
+  font-size: 13px;
+  color: #777;
+  margin: 0;
+}
+
+.clients-comments .boxes .boxes-pg {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.clients-comments .boxes .rate {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.clients-comments .boxes .rate .rate-img {
+  width: 90px;
+}
+
+.clients-comments .boxes .rate .rate-pg {
+  font-size: 12px;
+  color: black;
+}
+
+/* section 6 */
+#consult {
+  background-color: green;
+}
+
+/* section 7 */
+#footer {
+  padding: 60px 80px;
+}
+
+#footer .footer-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-content: center space-between;
+  gap: 70px;
+}
+
+.footer-content .aboutus-pg {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer-content .about-us {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-content .footer-head {
+  font-size: 20px;
+}
+
+.footer-content .about-us .socials i {
+  background-color: green;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  align-content: center;
+  align-items: center;
+  padding-left: 7px;
+}
+
+.footer-content .company .company-head {
+  margin-bottom: 10px;
+}
+
+.footer-content .company .company-pg {
+  line-height: 2;
+}
+
+.footer-content .contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-content .contact .info {
+  display: flex;
+  height: 30px;
+
+  /* box-shadow: 30px; */
+}
+
+.contact .info .push {
+  background-color: darkgreen;
+  border: none;
+  width: 50%;
+   color: white;
+  
+}
+
+.contact .info .button .click {
+  text-decoration: none;
+}
+
+#last-sec{
+  background-color: rgb(44 118 44);
+  padding: 10px 60px;
+}
+
+#last-sec .the-end{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ #last-sec .the-end p{
+  color: darkgreen;
+ }
+
+@media (width <= 768px) {
+  #hero-section .hero-content {
+    padding: 40px 20px;
+  }
+
+  #hero-section .hero-content .hero-head {
+    font-weight: 200;
+    font-size: 20px;
+  }
+
+  #header .nav-bar .nav-list {
+    display: none;
+  }
+
+  #header .menu-bar {
+    display: block;
+  }
+
+  #hero-section .hero-content h1 {
+    margin: 0 20px;
+  }
+
+  #hero-section .hero-content p {
+    padding: 0 30px;
+  }
+
+  #liberty-empire {
+    padding: 40px 20px;
+  }
+
+  #certificate {
+    padding: 40px 20px;
+  }
+
+  #certificate .certificate-empire {
+    grid-template-columns: 1fr;
+  }
+
+  /* section 4 */
+   #service {
+    padding: 40px 20px;
+  }
+
+  #service .service-box {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  #client-section {
+    padding: 40px 20px;
+  }
+
+  #client-section .clients-comments {
+    grid-template-columns: 1fr;
+  }
+
+  #consult {
+    grid-template-columns: 1fr;
+  }
+
+  #footer {
+    padding: 40px 20px;
+  }
+
+  #footer .footer-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
