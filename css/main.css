@@ -35,7 +35,7 @@ body {
   /* max-width: 1200px; */
 }
 
-#header {
+.header {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -43,7 +43,7 @@ body {
   padding: 0 20px;
 }
 
-#header .nav-bar .nav-list {
+.header .nav-bar .nav-list {
   display: flex;
 
   /* flex-direction: column; */
@@ -51,18 +51,18 @@ body {
   cursor: pointer;
 }
 
-#header .nav-bar span {
+.header .nav-bar span {
   color: white;
   background-color: rgb(9 75 9);
   padding: 10px;
 }
 
-#header .nav-bar .nav-list li a {
+.header .nav-bar .nav-list li a {
   color: black;
   text-decoration: none;
 }
 
-#header .btn {
+.header .btn {
   background: rgb(9 75 9);
   color: white;
   padding: 10px 20px;
@@ -70,17 +70,17 @@ body {
   cursor: pointer;
 }
 
-#header .nav-bar button:hover {
+.header .nav-bar button:hover {
   background-color: green;
 }
 
-#header .menu-bar {
+.header .menu-bar {
   display: none;
 }
 
 /* hero-style */
 
-#hero-section .hero-content {
+.hero-section .hero-content {
   background-image: url("./public/Hero\ Image.png");
   background-size: cover;
   background-position: center;
@@ -94,22 +94,22 @@ body {
   align-items: center;
 }
 
-#hero-section .hero-content .hero-head {
+.hero-section .hero-content .hero-head {
   color: white;
   font-weight: 500;
   font-size: 50px;
 }
 
-#hero-section .hero-content .hero-head span {
+.hero-section .hero-content .hero-head span {
   color: rgb(204 197 157);
 }
 
-#hero-section .hero-content .hero-pg {
+.hero-section .hero-content .hero-pg {
   color: white;
   padding: 0 33%;
 }
 
-#hero-section .hero-content .btn {
+.hero-section .hero-content .btn {
   display: flex;
   gap: 20px;
 }
@@ -130,19 +130,19 @@ body {
 }
 
 /* section 2 css */
-#liberty-empire {
+.liberty-empire {
   display: flex;
   padding: 60px 80px;
   gap: 40px;
   place-items: center center;
 }
 
-#liberty-empire .empire-img {
+.liberty-empire .empire-img {
   position: relative;
   display: inline-block;
 }
 
-#liberty-empire .empire-img .bg {
+.liberty-empire .empire-img .bg {
   background-color: rgb(9 75 9);
   position: absolute;
   top: 20px;
@@ -152,13 +152,13 @@ body {
   z-index: 1;
 }
 
-#liberty-empire .empire-img .image {
+.liberty-empire .empire-img .image {
   position: relative;
   z-index: 2;
   width: 100%;
 }
 
-#liberty-empire .empire-content {
+.liberty-empire .empire-content {
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -169,7 +169,7 @@ body {
   font-size: 14px;
 }
 
-#liberty-empire .empire-content .btn  {
+.liberty-empire .empire-content .btn  {
   width: 100px;
   height: 30px;
   color: white;
@@ -178,12 +178,12 @@ body {
 }
 
 /* section 3 */
-#certificate {
+.certificate {
   padding: 60px 80px;
   background-color: rgb(237 243 237);
 }
 
-#certificate .certificate-empire {
+.certificate .certificate-empire {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 50px;
@@ -221,27 +221,27 @@ body {
 }
 
 /* section 4 */
-#service {
+.service {
   padding: 60px 80px;
 }
 
-#service .service-heading {
+.service .service-heading {
   text-align: center;
   margin: 30px;
 }
 
-#service .service-heading p {
+.service .service-heading p {
   color: #555;
   margin-top: 10px;
 }
 
-#service .service-box {
+.service .service-box {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
 }
 
-#service .service-box .service-card {
+.service .service-box .service-card {
   border: 1px solid #e5e5e5;
   background: #fff;
   padding: 10px;
@@ -250,23 +250,23 @@ body {
   gap: 12px;
 }
 
-#service .service-box img {
+.service .service-box img {
   width: 100%;
   height: 180px;
   object-fit: cover;
 }
 
-#service .service-box h1 {
+.service .service-box h1 {
   font-size: 18px;
 }
 
-#service .service-box p {
+.service .service-box p {
   font-size: 14px;
   color: #555;
   line-height: 1.6;
 }
 
-#service .service-box .button {
+.service .service-box .button {
   margin-top: auto;
   background: none;
   border: none;
@@ -279,34 +279,34 @@ body {
 }
 
 /* section 5 */
-#client-section {
+.client-section {
   padding: 60px 80px;
   background-color: rgb(237 243 237);
 }
 
-#client-section .client-header {
+.client-section .client-header {
   text-align: center;
   max-width: 700px;
   margin: 0 auto 50px;
 }
 
-#client-section .client-header h1 {
+.client-section .client-header h1 {
   font-size: 32px;
   margin-bottom: 10px;
 }
 
-#client-section .client-header p {
+.client-section .client-header p {
   font-size: 14px;
   color: #666;
 }
 
-#client-section .clients-comments {
+.client-section .clients-comments {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
 }
 
-#client-section .clients-comments .boxes {
+.client-section .clients-comments .boxes {
   background: #fff;
   padding: 25px;
   border-radius: 6px;
@@ -361,16 +361,16 @@ body {
 }
 
 /* section 6 */
-#consult {
+.consult {
   background-color: green;
 }
 
 /* section 7 */
-#footer {
+.footer {
   padding: 60px 80px;
 }
 
-#footer .footer-content {
+.footer .footer-content {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   place-content: center space-between;
@@ -429,32 +429,33 @@ body {
   background-color: darkgreen;
   border: none;
   width: 50%;
-   color: white;
+  
   
 }
 
 .contact .info .button .click {
   text-decoration: none;
+  color: white;
 }
 
-#last-sec{
+.last-sec{
   background-color: rgb(44 118 44);
   padding: 10px 60px;
 }
 
-#last-sec .the-end{
+.last-sec .the-end{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
 }
 
- #last-sec .the-end p{
+ .last-sec .the-end p{
   color: darkgreen;
  }
 
 @media (width <= 768px) {
-  #hero-section .hero-content {
+  .hero-section .hero-content {
     padding: 40px 20px;
   }
 
@@ -463,61 +464,61 @@ body {
     font-size: 20px;
   }
 
-  #header .nav-bar .nav-list {
+  .header .nav-bar .nav-list {
     display: none;
   }
 
-  #header .menu-bar {
+  .header .menu-bar {
     display: block;
   }
 
-  #hero-section .hero-content h1 {
+  .hero-section .hero-content h1 {
     margin: 0 20px;
   }
 
-  #hero-section .hero-content p {
+  .hero-section .hero-content p {
     padding: 0 30px;
   }
 
-  #liberty-empire {
+  .liberty-empire {
     padding: 40px 20px;
   }
 
-  #certificate {
+  .certificate {
     padding: 40px 20px;
   }
 
-  #certificate .certificate-empire {
+  .certificate .certificate-empire {
     grid-template-columns: 1fr;
   }
 
   /* section 4 */
-   #service {
+   .service {
     padding: 40px 20px;
   }
 
-  #service .service-box {
+  .service .service-box {
     grid-template-columns: 1fr;
     padding: 20px;
   }
 
-  #client-section {
+  .client-section {
     padding: 40px 20px;
   }
 
-  #client-section .clients-comments {
+  .client-section .clients-comments {
     grid-template-columns: 1fr;
   }
 
-  #consult {
+  .consult {
     grid-template-columns: 1fr;
   }
 
-  #footer {
+  .footer {
     padding: 40px 20px;
   }
 
-  #footer .footer-content {
+  .footer .footer-content {
     grid-template-columns: 1fr;
     gap: 20px;
   }
